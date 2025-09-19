@@ -1,0 +1,130 @@
+.traffic-light-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.traffic-light-container {
+  background: #2c3e50;
+  border-radius: 15px;
+  padding: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+  border: 3px solid #34495e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: fit-content;
+}
+
+.light {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  margin: 8px 0;
+  cursor: pointer;
+  border: 3px solid #34495e;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  opacity: 1;
+}
+
+.light:hover {
+  transform: scale(1.05);
+}
+
+.light.red {
+  background: #ff4757;
+}
+
+.light.yellow {
+  background: #ffa502;
+}
+
+.light.green {
+  background: #2ed573;
+}
+
+.light.purple {
+  background: #a55eea;
+}
+
+.light.glow {
+  box-shadow: 
+    0 0 20px currentColor,
+    0 0 40px currentColor,
+    0 0 60px currentColor;
+  transform: scale(1.1);
+}
+
+.light.glow::before {
+  content: '';
+  position: absolute;
+  top: 20%;
+  left: 20%;
+  width: 30%;
+  height: 30%;
+  background: rgba(255,255,255,0.6);
+  border-radius: 50%;
+  filter: blur(10px);
+}
+
+.current-color {
+  color: white;
+  text-align: center;
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.controls {
+  margin-top: 30px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.btn {
+  background: #3742fa;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(55, 66, 250, 0.3);
+}
+
+.btn:hover {
+  background: #2f3542;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(55, 66, 250, 0.4);
+}
+
+.btn:active {
+  transform: translateY(0px);
+}
+
+.btn.cycle {
+  background: #ff3838;
+  box-shadow: 0 4px 15px rgba(255, 56, 56, 0.3);
+}
+
+.btn.cycle:hover {
+  background: #ff2828;
+  box-shadow: 0 6px 20px rgba(255, 56, 56, 0.4);
+}
+
+.btn.purple {
+  background: #a55eea;
+  box-shadow: 0 4px 15px rgba(165, 94, 234, 0.3);
+}
+
+.btn.purple:hover {
+  background: #9544d8;
+  box-shadow: 0 6px 20px rgba(165, 94, 234, 0.4);
+}
